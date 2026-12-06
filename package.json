@@ -1,11 +1,12 @@
 
 {
-"name": "telegram-bot",
-"version": "1.0.0",
-"scripts": {
-"start": "node bot.js"
-},
-"dependencies": {
-"dotenv": "^16.0.0"
-}
+  "name": "telegram-bot",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "node-telegram-bot-api": "^0.65.0"
+  }
 }
