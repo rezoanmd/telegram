@@ -7,4 +7,4 @@ services:
     startCommand: node bot.js
     envVars:
       - key: TELEGRAM_BOT_TOKEN
-        value: 9161097559:AAFuvCFDgNZNcNtGUwuW4svjIVP0_CzdWIg
+     
